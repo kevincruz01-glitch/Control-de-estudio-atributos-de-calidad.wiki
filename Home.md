@@ -1,5 +1,4 @@
 Welcome to the Control-de-estudio-atributos-de-calidad wiki!
-
 # Control de Estudio - Atributos de Calidad (Caso Foto Alpes)
 
 Este documento presenta la identificación de atributos de calidad y la construcción de escenarios de calidad para el caso de estudio **Foto Alpes**.
@@ -39,4 +38,10 @@ Este documento presenta la identificación de atributos de calidad y la construc
 | **Medida de respuesta** | Tiempo de generación de opciones < 3 segundos, con interfaz intuitiva y fácil de usar         |
 
 ---
+
+## 4. Integrantes del grupo
+- Juan David Sisa Tello — ID: 407452  
+- Sthefania Narváez — ID: 407492  
+- Anthony Cruz — ID: 406969  
+
 
